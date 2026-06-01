@@ -99,7 +99,7 @@ function Event() {
       </div>
 
       <p className="text-[#212529] text-[16px] lg:text-[18px] leading-7">
-        At Langma, we empower learners with expert foreign language
+        At hjdhjdshjsdLangma, we empower learners with expert foreign language
         training, cultural understanding, and globally aligned programs
         designed for students, professionals, and organizations. Since
         2007, we have delivered 50+ international and regional language
